@@ -1,124 +1,124 @@
 {
- "asOf": "2026-11-26",
- "generatedAt": "2026-11-28T03:41+05:30",
- "verdict": "PAPER SETUP",
- "verdictTone": "good",
- "summary": "MOTHERSON is in its entry zone. Log it as a paper trade only, because the tested rules lost money after charges.",
- "classification": "Bullish, overextended",
+ "asOf": "2026-12-01",
+ "generatedAt": "2026-12-01T09:30+05:30",
+ "verdict": "WAIT",
+ "verdictTone": "warn",
+ "summary": "No candidate is in its entry zone at a score worth acting on.",
+ "classification": "Moderately bullish",
  "market": [
   {
    "name": "NIFTY 50",
-   "close": 25884.5,
-   "d1": 0.25,
-   "d5": 2.6,
-   "rsi": 72.3,
-   "date": "2026-11-26"
+   "close": 26057.7,
+   "d1": -0.36,
+   "d5": 2.79,
+   "rsi": 69.3,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY 500",
-   "close": 24086.5,
-   "d1": 0.25,
-   "d5": 1.93,
-   "rsi": 67.9,
-   "date": "2026-11-26"
+   "close": 24358.5,
+   "d1": -0.13,
+   "d5": 2.57,
+   "rsi": 69.0,
+   "date": "2026-12-01"
   },
   {
    "name": "BANK NIFTY",
-   "close": 63535.3,
-   "d1": -0.26,
-   "d5": 2.41,
-   "rsi": 69.8,
-   "date": "2026-11-26"
+   "close": 64528.3,
+   "d1": -0.4,
+   "d5": 3.1,
+   "rsi": 69.9,
+   "date": "2026-12-01"
   },
   {
    "name": "India VIX",
-   "close": 16.84,
-   "d1": -4.7,
-   "d5": 8.16,
-   "rsi": 55.9,
-   "date": "2026-11-26"
+   "close": 15.96,
+   "d1": -1.24,
+   "d5": -9.83,
+   "rsi": 49.4,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY IT",
-   "close": 33386.95,
-   "d1": 3.66,
-   "d5": 6.8,
-   "rsi": 65.9,
-   "date": "2026-11-26"
+   "close": 33053.5,
+   "d1": -1.17,
+   "d5": 3.78,
+   "rsi": 59.5,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY Auto",
-   "close": 28623.45,
-   "d1": -0.69,
-   "d5": 4.48,
-   "rsi": 63.5,
-   "date": "2026-11-26"
+   "close": 28688.05,
+   "d1": -0.18,
+   "d5": 0.69,
+   "rsi": 61.8,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY Pharma",
-   "close": 29090.85,
-   "d1": 0.45,
-   "d5": 3.16,
-   "rsi": 72.8,
-   "date": "2026-11-26"
+   "close": 29565.9,
+   "d1": -0.5,
+   "d5": 4.51,
+   "rsi": 73.0,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY Metal",
-   "close": 11713.5,
-   "d1": 1.17,
-   "d5": -4.16,
-   "rsi": 37.2,
-   "date": "2026-11-26"
+   "close": 12014.3,
+   "d1": 0.2,
+   "d5": 1.65,
+   "rsi": 45.6,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY FMCG",
-   "close": 49673.55,
-   "d1": -0.94,
-   "d5": 4.42,
-   "rsi": 71.5,
-   "date": "2026-11-26"
+   "close": 49505.0,
+   "d1": -0.26,
+   "d5": 2.47,
+   "rsi": 67.5,
+   "date": "2026-12-01"
   },
   {
    "name": "NIFTY Energy",
-   "close": 36880.3,
-   "d1": 0.58,
-   "d5": -0.27,
-   "rsi": 51.8,
-   "date": "2026-11-26"
+   "close": 37482.8,
+   "d1": -0.09,
+   "d5": 2.26,
+   "rsi": 59.0,
+   "date": "2026-12-01"
   },
   {
    "name": "S&P 500",
-   "close": 7297.49,
-   "d1": 1.6,
-   "d5": 1.7,
-   "rsi": 44.9,
-   "date": "2026-11-27"
+   "close": 7344.73,
+   "d1": 0.65,
+   "d5": 6.29,
+   "rsi": 46.9,
+   "date": "2026-11-30"
   },
   {
    "name": "Brent crude",
-   "close": 90.84,
-   "d1": -3.98,
-   "d5": -1.24,
-   "rsi": 39.5,
-   "date": "2026-11-28"
+   "close": 89.31,
+   "d1": -6.64,
+   "d5": -0.07,
+   "rsi": 37.5,
+   "date": "2026-12-01"
   },
   {
    "name": "USD/INR",
-   "close": 92.98,
-   "d1": 0.8,
-   "d5": -0.34,
-   "rsi": 38.2,
-   "date": "2026-11-27"
+   "close": 91.55,
+   "d1": -1.54,
+   "d5": -1.47,
+   "rsi": 27.9,
+   "date": "2026-12-01"
   }
  ],
  "notes": [
-  "76 of 99 NIFTY 100 stocks scanned are above EMA 20, and 11 have an RSI above 70.",
-  "NIFTY is 4.1% from its EMA 20."
+  "82 of 99 NIFTY 100 stocks scanned are above EMA 20, and 9 have an RSI above 70.",
+  "NIFTY is 3.6% from its EMA 20."
  ],
  "candidates": [
   {
-   "symbol": "HDFCLIFE",
-   "name": "HDFC Life Insurance Company Ltd.",
+   "symbol": "CANBK",
+   "name": "Canara Bank",
    "sector": "Financial Services",
    "score": 60,
    "scoreOf": 75,
@@ -128,7 +128,7 @@
      20
     ],
     "Volume and delivery": [
-     10,
+     0,
      10
     ],
     "Sector and strength": [
@@ -140,103 +140,45 @@
      10
     ],
     "Net risk/reward": [
-     8,
+     15,
      15
     ],
     "Market": [
-     7,
-     10
-    ]
-   },
-   "recommendation": "WAIT FOR ENTRY",
-   "close": 594.4,
-   "vwap": 601.4,
-   "rsi": 60.6,
-   "volRatio": 1.57,
-   "delivery": 57.26,
-   "rs20": 2.0,
-   "ema20": 572.0,
-   "ema50": 557.7,
-   "ema200": 589.7,
-   "entryLow": 569.1,
-   "entryHigh": 577.7,
-   "entry": 573.4,
-   "stop": 542.6,
-   "t1": 609.75,
-   "t2": 635.05,
-   "inZone": false,
-   "supportLevels": [
-    567.7,
-    547.2
-   ],
-   "resistanceLevels": [
-    609.8,
-    788.5
-   ]
-  },
-  {
-   "symbol": "HINDUNILVR",
-   "name": "Hindustan Unilever Ltd.",
-   "sector": "Fast Moving Consumer Goods",
-   "score": 58,
-   "scoreOf": 75,
-   "parts": {
-    "Trend": [
-     20,
-     20
-    ],
-    "Volume and delivery": [
      10,
      10
-    ],
-    "Sector and strength": [
-     5,
-     10
-    ],
-    "Support and resistance": [
-     5,
-     10
-    ],
-    "Net risk/reward": [
-     11,
-     15
-    ],
-    "Market": [
-     7,
-     10
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 2130.8,
-   "vwap": 2144.95,
-   "rsi": 68.3,
-   "volRatio": 1.53,
-   "delivery": 51.83,
-   "rs20": 3.4,
-   "ema20": 2004.6,
-   "ema50": 1970.1,
-   "ema200": 2092.2,
-   "entryLow": 1994.55,
-   "entryHigh": 2024.6,
-   "entry": 2009.55,
-   "stop": 1949.0,
-   "t1": 2138.0,
-   "t2": 2198.6,
+   "close": 134.72,
+   "vwap": null,
+   "rsi": 61.1,
+   "volRatio": 0.06,
+   "delivery": null,
+   "rs20": 1.6,
+   "ema20": 130.5,
+   "ema50": 127.0,
+   "ema200": 128.2,
+   "entryLow": 129.85,
+   "entryHigh": 131.8,
+   "entry": 130.8,
+   "stop": 126.85,
+   "t1": 140.3,
+   "t2": 144.3,
    "inZone": false,
    "supportLevels": [
-    1961.0,
-    1932.0
+    127.8,
+    126.2
    ],
    "resistanceLevels": [
-    2138.0,
-    2213.0
+    140.3,
+    162.9
    ]
   },
   {
-   "symbol": "CIPLA",
-   "name": "Cipla Ltd.",
-   "sector": "Healthcare",
-   "score": 53,
+   "symbol": "POWERGRID",
+   "name": "Power Grid Corporation of India Ltd.",
+   "sector": "Power",
+   "score": 55,
    "scoreOf": 75,
    "parts": {
     "Trend": [
@@ -244,7 +186,7 @@
      20
     ],
     "Volume and delivery": [
-     8,
+     0,
      10
     ],
     "Sector and strength": [
@@ -256,57 +198,57 @@
      10
     ],
     "Net risk/reward": [
-     8,
+     15,
      15
     ],
     "Market": [
-     7,
+     10,
      10
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 1450.0,
-   "vwap": 1452.82,
-   "rsi": 67.2,
-   "volRatio": 1.15,
-   "delivery": 48.1,
-   "rs20": -6.4,
-   "ema20": 1401.4,
-   "ema50": 1387.7,
-   "ema200": 1395.9,
-   "entryLow": 1394.4,
-   "entryHigh": 1415.4,
-   "entry": 1404.9,
-   "stop": 1374.4,
-   "t1": 1443.6,
-   "t2": 1465.85,
+   "close": 275.95,
+   "vwap": null,
+   "rsi": 63.2,
+   "volRatio": 0.74,
+   "delivery": null,
+   "rs20": -8.9,
+   "ema20": 265.1,
+   "ema50": 263.1,
+   "ema200": 274.5,
+   "entryLow": 263.75,
+   "entryHigh": 267.75,
+   "entry": 265.75,
+   "stop": 253.35,
+   "t1": 294.1,
+   "t2": 306.5,
    "inZone": false,
    "supportLevels": [
-    1381.3,
-    1366.1
+    263.0,
+    262.8
    ],
    "resistanceLevels": [
-    1443.6,
-    1474.3
+    294.1,
+    325.0
    ]
   },
   {
-   "symbol": "GRASIM",
-   "name": "Grasim Industries Ltd.",
-   "sector": "Construction Materials",
-   "score": 51,
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Ltd.",
+   "sector": "Oil Gas & Consumable Fuels",
+   "score": 49,
    "scoreOf": 75,
    "parts": {
     "Trend": [
-     20,
+     15,
      20
     ],
     "Volume and delivery": [
-     5,
+     0,
      10
     ],
     "Sector and strength": [
-     0,
+     5,
      10
     ],
     "Support and resistance": [
@@ -318,34 +260,34 @@
      15
     ],
     "Market": [
-     7,
+     10,
      10
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 3179.0,
-   "vwap": 3167.49,
-   "rsi": 60.1,
-   "volRatio": 0.64,
-   "delivery": 60.59,
-   "rs20": -4.2,
-   "ema20": 3088.4,
-   "ema50": 3080.4,
-   "ema200": 3021.3,
-   "entryLow": 3072.95,
-   "entryHigh": 3119.3,
-   "entry": 3096.1,
-   "stop": 2990.9,
-   "t1": 3212.5,
-   "t2": 3306.5,
+   "close": 1386.8,
+   "vwap": null,
+   "rsi": 68.2,
+   "volRatio": 0.04,
+   "delivery": null,
+   "rs20": 6.0,
+   "ema20": 1341.1,
+   "ema50": 1297.1,
+   "ema200": 1316.2,
+   "entryLow": 1334.4,
+   "entryHigh": 1354.5,
+   "entry": 1344.45,
+   "stop": 1291.35,
+   "t1": 1401.7,
+   "t2": 1450.6,
    "inZone": false,
    "supportLevels": [
-    3066.4,
-    3009.0
+    1298.1,
+    1271.0
    ],
    "resistanceLevels": [
-    3212.5,
-    3217.3
+    1401.7,
+    1611.8
    ]
   },
   {
@@ -356,11 +298,11 @@
    "scoreOf": 75,
    "parts": {
     "Trend": [
-     15,
+     20,
      20
     ],
     "Volume and delivery": [
-     8,
+     0,
      10
     ],
     "Sector and strength": [
@@ -376,34 +318,92 @@
      15
     ],
     "Market": [
-     7,
+     10,
      10
     ]
    },
-   "recommendation": "PAPER SETUP",
-   "close": 164.61,
-   "vwap": 166.41,
-   "rsi": 52.8,
-   "volRatio": 0.92,
-   "delivery": 57.09,
-   "rs20": -9.6,
-   "ema20": 163.1,
-   "ema50": 161.0,
-   "ema200": 145.9,
-   "entryLow": 162.25,
-   "entryHigh": 164.7,
-   "entry": 163.45,
-   "stop": 154.75,
-   "t1": 173.25,
-   "t2": 180.85,
-   "inZone": true,
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 169.56,
+   "vwap": null,
+   "rsi": 56.4,
+   "volRatio": 0.15,
+   "delivery": null,
+   "rs20": -4.7,
+   "ema20": 164.4,
+   "ema50": 161.8,
+   "ema200": 146.5,
+   "entryLow": 163.6,
+   "entryHigh": 166.05,
+   "entry": 164.8,
+   "stop": 158.5,
+   "t1": 172.0,
+   "t2": 177.5,
+   "inZone": false,
    "supportLevels": [
     159.9,
     156.4
    ],
    "resistanceLevels": [
-    173.3,
+    172.0,
     173.3
+   ]
+  },
+  {
+   "symbol": "BEL",
+   "name": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "score": 48,
+   "scoreOf": 75,
+   "parts": {
+    "Trend": [
+     20,
+     20
+    ],
+    "Volume and delivery": [
+     0,
+     10
+    ],
+    "Sector and strength": [
+     0,
+     10
+    ],
+    "Support and resistance": [
+     10,
+     10
+    ],
+    "Net risk/reward": [
+     8,
+     15
+    ],
+    "Market": [
+     10,
+     10
+    ]
+   },
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 415.65,
+   "vwap": null,
+   "rsi": 67.0,
+   "volRatio": 0.14,
+   "delivery": null,
+   "rs20": -0.7,
+   "ema20": 399.5,
+   "ema50": 394.2,
+   "ema200": 400.5,
+   "entryLow": 397.45,
+   "entryHigh": 403.45,
+   "entry": 400.45,
+   "stop": 390.7,
+   "t1": 414.45,
+   "t2": 420.05,
+   "inZone": false,
+   "supportLevels": [
+    395.8,
+    392.6
+   ],
+   "resistanceLevels": [
+    414.5,
+    414.5
    ]
   }
  ],
@@ -414,141 +414,141 @@
     "symbol": "DIVISLAB",
     "name": "Divi's Laboratories Ltd.",
     "sector": "Healthcare",
-    "close": 11631.0,
-    "ret6m": 72.1
+    "close": 11959.0,
+    "ret6m": 79.4
    },
    {
     "symbol": "ETERNAL",
     "name": "Eternal Ltd.",
     "sector": "Consumer Services",
-    "close": 367.7,
-    "ret6m": 48.5
-   },
-   {
-    "symbol": "PNB",
-    "name": "Punjab National Bank",
-    "sector": "Financial Services",
-    "close": 147.5,
-    "ret6m": 38.8
-   },
-   {
-    "symbol": "DLF",
-    "name": "DLF Ltd.",
-    "sector": "Realty",
-    "close": 807.8,
-    "ret6m": 36.4
+    "close": 376.45,
+    "ret6m": 50.2
    },
    {
     "symbol": "BOSCHLTD",
     "name": "Bosch Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 48830.0,
-    "ret6m": 34.5
+    "close": 53085.0,
+    "ret6m": 44.9
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank",
+    "sector": "Financial Services",
+    "close": 151.27,
+    "ret6m": 42.6
    },
    {
     "symbol": "TVSMOTOR",
     "name": "TVS Motor Company Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 4550.1,
-    "ret6m": 31.1
+    "close": 4556.4,
+    "ret6m": 35.8
+   },
+   {
+    "symbol": "DLF",
+    "name": "DLF Ltd.",
+    "sector": "Realty",
+    "close": 805.45,
+    "ret6m": 35.6
    },
    {
     "symbol": "KOTAKBANK",
     "name": "Kotak Mahindra Bank Ltd.",
     "sector": "Financial Services",
-    "close": 509.95,
-    "ret6m": 29.8
-   },
-   {
-    "symbol": "TECHM",
-    "name": "Tech Mahindra Ltd.",
-    "sector": "Information Technology",
-    "close": 1854.7,
-    "ret6m": 29.2
-   },
-   {
-    "symbol": "HCLTECH",
-    "name": "HCL Technologies Ltd.",
-    "sector": "Information Technology",
-    "close": 1468.6,
-    "ret6m": 26.0
-   },
-   {
-    "symbol": "INDIGO",
-    "name": "InterGlobe Aviation Ltd.",
-    "sector": "Services",
-    "close": 5625.0,
-    "ret6m": 24.9
+    "close": 515.25,
+    "ret6m": 34.1
    },
    {
     "symbol": "ICICIBANK",
     "name": "ICICI Bank Ltd.",
     "sector": "Financial Services",
-    "close": 1611.0,
-    "ret6m": 24.7
+    "close": 1658.2,
+    "ret6m": 32.0
+   },
+   {
+    "symbol": "INDIGO",
+    "name": "InterGlobe Aviation Ltd.",
+    "sector": "Services",
+    "close": 5688.0,
+    "ret6m": 29.1
    },
    {
     "symbol": "UNIONBANK",
     "name": "Union Bank of India",
     "sector": "Financial Services",
-    "close": 210.2,
-    "ret6m": 24.5
+    "close": 215.21,
+    "ret6m": 28.2
    },
    {
-    "symbol": "MOTHERSON",
-    "name": "Samvardhana Motherson International Ltd.",
-    "sector": "Automobile and Auto Components",
-    "close": 164.61,
-    "ret6m": 21.1
-   },
-   {
-    "symbol": "SBIN",
-    "name": "State Bank of India",
-    "sector": "Financial Services",
-    "close": 1136.65,
-    "ret6m": 17.2
-   },
-   {
-    "symbol": "BAJFINANCE",
-    "name": "Bajaj Finance Ltd.",
-    "sector": "Financial Services",
-    "close": 1097.85,
-    "ret6m": 16.6
-   },
-   {
-    "symbol": "CHOLAFIN",
-    "name": "Cholamandalam Investment and Finance Company Ltd.",
-    "sector": "Financial Services",
-    "close": 1842.9,
-    "ret6m": 15.8
-   },
-   {
-    "symbol": "TCS",
-    "name": "Tata Consultancy Services Ltd.",
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Ltd.",
     "sector": "Information Technology",
-    "close": 2640.3,
-    "ret6m": 14.4
-   },
-   {
-    "symbol": "TRENT",
-    "name": "Trent Ltd.",
-    "sector": "Consumer Services",
-    "close": 3262.6,
-    "ret6m": 13.8
-   },
-   {
-    "symbol": "TATACAP",
-    "name": "Tata Capital Ltd.",
-    "sector": "Financial Services",
-    "close": 350.3,
-    "ret6m": 13.2
+    "close": 925.05,
+    "ret6m": 24.7
    },
    {
     "symbol": "BAJAJHLDNG",
     "name": "Bajaj Holdings & Investment Ltd.",
     "sector": "Financial Services",
-    "close": 11933.0,
-    "ret6m": 12.1
+    "close": 12704.0,
+    "ret6m": 22.6
+   },
+   {
+    "symbol": "HAL",
+    "name": "Hindustan Aeronautics Ltd.",
+    "sector": "Capital Goods",
+    "close": 5270.0,
+    "ret6m": 22.4
+   },
+   {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Ltd.",
+    "sector": "Financial Services",
+    "close": 1097.0,
+    "ret6m": 20.8
+   },
+   {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd.",
+    "sector": "Information Technology",
+    "close": 1427.3,
+    "ret6m": 20.6
+   },
+   {
+    "symbol": "TRENT",
+    "name": "Trent Ltd.",
+    "sector": "Consumer Services",
+    "close": 3348.8,
+    "ret6m": 18.9
+   },
+   {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "sector": "Financial Services",
+    "close": 1144.1,
+    "ret6m": 18.6
+   },
+   {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank Ltd.",
+    "sector": "Financial Services",
+    "close": 869.65,
+    "ret6m": 16.8
+   },
+   {
+    "symbol": "MOTHERSON",
+    "name": "Samvardhana Motherson International Ltd.",
+    "sector": "Automobile and Auto Components",
+    "close": 169.56,
+    "ret6m": 16.3
+   },
+   {
+    "symbol": "BHARTIARTL",
+    "name": "Bharti Airtel Ltd.",
+    "sector": "Telecommunication",
+    "close": 2124.1,
+    "ret6m": 16.1
    }
   ]
  },
@@ -1068,10 +1068,12 @@
   ]
  ],
  "validation": {
-  "sessionsTracked": 12,
+  "sessionsTracked": 13,
   "backtestEdge": false
  },
- "gaps": [],
+ "gaps": [
+  "NSE delivery data was unavailable today, so delivery percentages are missing."
+ ],
  "evidence": {
   "summary": "No dip-buying version beat simply holding the NIFTY. Splitting those trades across more companies made results much worse, because each stock adds its own charges.",
   "rows": [

@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-15",
- "generatedAt": "2026-12-17T03:21+05:30",
+ "asOf": "2026-12-16",
+ "generatedAt": "2026-12-18T00:02+05:30",
  "verdict": "WAIT",
  "verdictTone": "warn",
  "summary": "No candidate is in its entry zone at a score worth acting on.",
@@ -8,118 +8,176 @@
  "market": [
   {
    "name": "NIFTY 50",
-   "close": 25900.6,
-   "d1": -0.12,
-   "d5": -0.13,
-   "rsi": 61.8,
-   "date": "2026-12-15"
+   "close": 25666.7,
+   "d1": -0.9,
+   "d5": -1.14,
+   "rsi": 56.0,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY 500",
-   "close": 24200.5,
-   "d1": -0.09,
-   "d5": -0.36,
-   "rsi": 60.9,
-   "date": "2026-12-15"
+   "close": 24001.4,
+   "d1": -0.82,
+   "d5": -1.26,
+   "rsi": 54.6,
+   "date": "2026-12-16"
   },
   {
    "name": "BANK NIFTY",
-   "close": 64081.75,
-   "d1": -0.48,
-   "d5": -0.12,
-   "rsi": 61.3,
-   "date": "2026-12-15"
+   "close": 63250.95,
+   "d1": -1.3,
+   "d5": -1.63,
+   "rsi": 55.1,
+   "date": "2026-12-16"
   },
   {
    "name": "India VIX",
-   "close": 14.25,
-   "d1": -4.81,
-   "d5": -1.25,
-   "rsi": 39.3,
-   "date": "2026-12-15"
+   "close": 14.58,
+   "d1": 2.32,
+   "d5": 0.9,
+   "rsi": 42.9,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY IT",
-   "close": 33867.05,
-   "d1": -0.21,
-   "d5": -2.28,
-   "rsi": 57.3,
-   "date": "2026-12-15"
+   "close": 32949.8,
+   "d1": -2.71,
+   "d5": -6.24,
+   "rsi": 49.6,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY Auto",
-   "close": 28906.65,
-   "d1": 0.81,
-   "d5": 1.77,
-   "rsi": 62.6,
-   "date": "2026-12-15"
+   "close": 28539.8,
+   "d1": -1.27,
+   "d5": 0.99,
+   "rsi": 56.7,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY Pharma",
-   "close": 30997.65,
-   "d1": 1.22,
-   "d5": 2.29,
-   "rsi": 80.1,
-   "date": "2026-12-15"
+   "close": 30808.05,
+   "d1": -0.61,
+   "d5": 1.37,
+   "rsi": 75.2,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY Metal",
-   "close": 11640.1,
-   "d1": -0.31,
-   "d5": -2.99,
-   "rsi": 38.3,
-   "date": "2026-12-15"
+   "close": 11647.0,
+   "d1": 0.06,
+   "d5": -2.44,
+   "rsi": 38.6,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY FMCG",
-   "close": 48576.3,
-   "d1": -0.46,
-   "d5": -2.21,
-   "rsi": 53.3,
-   "date": "2026-12-15"
+   "close": 48712.3,
+   "d1": 0.28,
+   "d5": -1.12,
+   "rsi": 54.6,
+   "date": "2026-12-16"
   },
   {
    "name": "NIFTY Energy",
-   "close": 36348.45,
-   "d1": -0.84,
-   "d5": -2.2,
-   "rsi": 40.7,
-   "date": "2026-12-15"
+   "close": 36170.15,
+   "d1": -0.49,
+   "d5": -2.1,
+   "rsi": 38.3,
+   "date": "2026-12-16"
   },
   {
    "name": "S&P 500",
-   "close": 6974.08,
-   "d1": 1.17,
-   "d5": -3.91,
-   "rsi": 36.2,
-   "date": "2026-12-16"
+   "close": 7185.73,
+   "d1": 3.03,
+   "d5": 1.97,
+   "rsi": 47.1,
+   "date": "2026-12-17"
   },
   {
    "name": "Brent crude",
-   "close": 84.87,
-   "d1": 2.04,
-   "d5": -5.38,
-   "rsi": 33.9,
-   "date": "2026-12-16"
+   "close": 87.36,
+   "d1": 1.37,
+   "d5": -3.13,
+   "rsi": 40.2,
+   "date": "2026-12-17"
   },
   {
    "name": "USD/INR",
-   "close": 92.09,
-   "d1": -0.1,
-   "d5": -0.49,
-   "rsi": 38.1,
-   "date": "2026-12-16"
+   "close": 92.28,
+   "d1": 0.3,
+   "d5": -0.23,
+   "rsi": 41.4,
+   "date": "2026-12-17"
   }
  ],
  "notes": [
-  "52 of 99 NIFTY 100 stocks scanned are above EMA 20, and 8 have an RSI above 70.",
-  "NIFTY is 1.2% from its EMA 20."
+  "46 of 99 NIFTY 100 stocks scanned are above EMA 20, and 4 have an RSI above 70.",
+  "NIFTY is 0.3% from its EMA 20."
  ],
  "candidates": [
   {
-   "symbol": "MOTHERSON",
-   "name": "Samvardhana Motherson International Ltd.",
-   "sector": "Automobile and Auto Components",
+   "symbol": "PIDILITIND",
+   "name": "Pidilite Industries Ltd.",
+   "sector": "Chemicals",
+   "score": 67,
+   "scoreOf": 75,
+   "parts": {
+    "Trend": [
+     15,
+     20
+    ],
+    "Volume and delivery": [
+     8,
+     10
+    ],
+    "Sector and strength": [
+     10,
+     10
+    ],
+    "Support and resistance": [
+     10,
+     10
+    ],
+    "Net risk/reward": [
+     14,
+     15
+    ],
+    "Market": [
+     10,
+     10
+    ]
+   },
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 1628.1,
+   "vwap": 1634.56,
+   "rsi": 59.4,
+   "volRatio": 0.99,
+   "delivery": 64.53,
+   "rs20": 5.0,
+   "ema20": 1591.6,
+   "ema50": 1566.8,
+   "ema200": 1534.8,
+   "entryLow": 1583.65,
+   "entryHigh": 1607.55,
+   "entry": 1595.6,
+   "stop": 1558.15,
+   "t1": 1687.7,
+   "t2": 1725.15,
+   "inZone": false,
+   "supportLevels": [
+    1567.0,
+    1533.0
+   ],
+   "resistanceLevels": [
+    1687.7,
+    1707.5
+   ]
+  },
+  {
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd.",
+   "sector": "Construction",
    "score": 67,
    "scoreOf": 75,
    "parts": {
@@ -128,7 +186,65 @@
      20
     ],
     "Volume and delivery": [
-     8,
+     10,
+     10
+    ],
+    "Sector and strength": [
+     10,
+     10
+    ],
+    "Support and resistance": [
+     10,
+     10
+    ],
+    "Net risk/reward": [
+     7,
+     15
+    ],
+    "Market": [
+     10,
+     10
+    ]
+   },
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 4290.0,
+   "vwap": 4320.31,
+   "rsi": 67.4,
+   "volRatio": 2.33,
+   "delivery": 55.82,
+   "rs20": 2.1,
+   "ema20": 4148.2,
+   "ema50": 4050.3,
+   "ema200": 3949.8,
+   "entryLow": 4127.45,
+   "entryHigh": 4189.65,
+   "entry": 4158.55,
+   "stop": 4083.35,
+   "t1": 4259.0,
+   "t2": 4308.95,
+   "inZone": false,
+   "supportLevels": [
+    4099.9,
+    4091.1
+   ],
+   "resistanceLevels": [
+    4259.0,
+    4440.0
+   ]
+  },
+  {
+   "symbol": "MOTHERSON",
+   "name": "Samvardhana Motherson International Ltd.",
+   "sector": "Automobile and Auto Components",
+   "score": 64,
+   "scoreOf": 75,
+   "parts": {
+    "Trend": [
+     15,
+     20
+    ],
+    "Volume and delivery": [
+     10,
      10
     ],
     "Sector and strength": [
@@ -149,35 +265,35 @@
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 169.0,
-   "vwap": 170.94,
-   "rsi": 54.2,
-   "volRatio": 2.8,
-   "delivery": 47.1,
+   "close": 168.37,
+   "vwap": 169.22,
+   "rsi": 53.4,
+   "volRatio": 2.79,
+   "delivery": 58.75,
    "rs20": 1.3,
-   "ema20": 166.1,
-   "ema50": 163.5,
-   "ema200": 148.4,
-   "entryLow": 165.3,
-   "entryHigh": 167.8,
-   "entry": 166.55,
-   "stop": 160.55,
-   "t1": 172.95,
-   "t2": 178.6,
+   "ema20": 166.3,
+   "ema50": 163.7,
+   "ema200": 148.6,
+   "entryLow": 165.5,
+   "entryHigh": 168.0,
+   "entry": 166.75,
+   "stop": 160.5,
+   "t1": 173.25,
+   "t2": 179.3,
    "inZone": false,
    "supportLevels": [
     162.0,
     161.0
    ],
    "resistanceLevels": [
-    172.9,
-    173.3
+    173.3,
+    175.0
    ]
   },
   {
-   "symbol": "ZYDUSLIFE",
-   "name": "Zydus Lifesciences Ltd.",
-   "sector": "Healthcare",
+   "symbol": "SIEMENS",
+   "name": "Siemens Ltd.",
+   "sector": "Capital Goods",
    "score": 63,
    "scoreOf": 75,
    "parts": {
@@ -207,90 +323,36 @@
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 1264.5,
-   "vwap": 1261.81,
-   "rsi": 65.4,
-   "volRatio": 0.51,
-   "delivery": 51.42,
-   "rs20": 3.7,
-   "ema20": 1217.6,
-   "ema50": 1193.0,
-   "ema200": 1104.9,
-   "entryLow": 1211.5,
-   "entryHigh": 1229.8,
-   "entry": 1220.65,
-   "stop": 1173.15,
-   "t1": 1274.3,
-   "t2": 1315.7,
+   "close": 3765.0,
+   "vwap": 3771.76,
+   "rsi": 60.3,
+   "volRatio": 3.34,
+   "delivery": 21.06,
+   "rs20": 4.6,
+   "ema20": 3664.6,
+   "ema50": 3652.0,
+   "ema200": 3599.2,
+   "entryLow": 3646.3,
+   "entryHigh": 3701.25,
+   "entry": 3673.8,
+   "stop": 3580.1,
+   "t1": 3780.0,
+   "t2": 3861.2,
    "inZone": false,
    "supportLevels": [
-    1181.1,
-    1172.0
+    3628.3,
+    3601.1
    ],
    "resistanceLevels": [
-    1274.3
+    3780.0,
+    3792.2
    ]
   },
   {
-   "symbol": "TECHM",
-   "name": "Tech Mahindra Ltd.",
-   "sector": "Information Technology",
-   "score": 62,
-   "scoreOf": 75,
-   "parts": {
-    "Trend": [
-     15,
-     20
-    ],
-    "Volume and delivery": [
-     8,
-     10
-    ],
-    "Sector and strength": [
-     10,
-     10
-    ],
-    "Support and resistance": [
-     10,
-     10
-    ],
-    "Net risk/reward": [
-     9,
-     15
-    ],
-    "Market": [
-     10,
-     10
-    ]
-   },
-   "recommendation": "WAIT FOR ENTRY",
-   "close": 958.35,
-   "vwap": 965.77,
-   "rsi": 61.1,
-   "volRatio": 1.58,
-   "delivery": 45.8,
-   "rs20": 5.5,
-   "ema20": 927.3,
-   "ema50": 888.5,
-   "ema200": 811.8,
-   "entryLow": 922.65,
-   "entryHigh": 936.55,
-   "entry": 929.6,
-   "stop": 878.75,
-   "t1": 980.45,
-   "t2": 1031.3,
-   "inZone": false,
-   "supportLevels": [
-    886.5,
-    880.7
-   ],
-   "resistanceLevels": []
-  },
-  {
-   "symbol": "PIDILITIND",
-   "name": "Pidilite Industries Ltd.",
-   "sector": "Chemicals",
-   "score": 62,
+   "symbol": "TORNTPHARM",
+   "name": "Torrent Pharmaceuticals Ltd.",
+   "sector": "Healthcare",
+   "score": 60,
    "scoreOf": 75,
    "parts": {
     "Trend": [
@@ -298,7 +360,7 @@
      20
     ],
     "Volume and delivery": [
-     5,
+     10,
      10
     ],
     "Sector and strength": [
@@ -310,7 +372,7 @@
      10
     ],
     "Net risk/reward": [
-     7,
+     0,
      15
     ],
     "Market": [
@@ -319,87 +381,29 @@
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 1636.0,
-   "vwap": 1637.48,
-   "rsi": 61.2,
-   "volRatio": 0.68,
-   "delivery": 70.03,
-   "rs20": 3.4,
-   "ema20": 1587.8,
-   "ema50": 1564.3,
-   "ema200": 1533.9,
-   "entryLow": 1579.85,
-   "entryHigh": 1603.65,
-   "entry": 1591.75,
-   "stop": 1524.0,
-   "t1": 1687.7,
-   "t2": 1727.25,
+   "close": 5184.5,
+   "vwap": 5197.95,
+   "rsi": 66.6,
+   "volRatio": 1.32,
+   "delivery": 50.81,
+   "rs20": 9.9,
+   "ema20": 4976.1,
+   "ema50": 4871.4,
+   "ema200": 4603.0,
+   "entryLow": 4951.25,
+   "entryHigh": 5025.85,
+   "entry": 4988.55,
+   "stop": 4877.9,
+   "t1": 5176.6,
+   "t2": 5209.85,
    "inZone": false,
    "supportLevels": [
-    1567.0,
-    1533.0
+    4905.0,
+    4855.0
    ],
    "resistanceLevels": [
-    1687.7,
-    1707.5
-   ]
-  },
-  {
-   "symbol": "BEL",
-   "name": "Bharat Electronics Ltd.",
-   "sector": "Capital Goods",
-   "score": 61,
-   "scoreOf": 75,
-   "parts": {
-    "Trend": [
-     20,
-     20
-    ],
-    "Volume and delivery": [
-     3,
-     10
-    ],
-    "Sector and strength": [
-     10,
-     10
-    ],
-    "Support and resistance": [
-     10,
-     10
-    ],
-    "Net risk/reward": [
-     8,
-     15
-    ],
-    "Market": [
-     10,
-     10
-    ]
-   },
-   "recommendation": "WAIT FOR ENTRY",
-   "close": 426.9,
-   "vwap": 423.31,
-   "rsi": 65.9,
-   "volRatio": 0.62,
-   "delivery": 49.84,
-   "rs20": 3.9,
-   "ema20": 412.7,
-   "ema50": 402.7,
-   "ema200": 402.3,
-   "entryLow": 410.6,
-   "entryHigh": 416.8,
-   "entry": 413.7,
-   "stop": 403.1,
-   "t1": 428.8,
-   "t2": 434.85,
-   "inZone": false,
-   "supportLevels": [
-    405.5,
-    402.9
-   ],
-   "resistanceLevels": [
-    428.8,
-    473.5
+    5176.6,
+    5257.5
    ]
   }
  ],
@@ -410,141 +414,141 @@
     "symbol": "DIVISLAB",
     "name": "Divi's Laboratories Ltd.",
     "sector": "Healthcare",
-    "close": 12920.0,
-    "ret6m": 94.6
+    "close": 12602.0,
+    "ret6m": 90.7
    },
    {
     "symbol": "ETERNAL",
     "name": "Eternal Ltd.",
     "sector": "Consumer Services",
-    "close": 408.6,
-    "ret6m": 67.6
+    "close": 406.95,
+    "ret6m": 61.5
    },
    {
     "symbol": "BOSCHLTD",
     "name": "Bosch Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 58000.0,
-    "ret6m": 48.5
-   },
-   {
-    "symbol": "DLF",
-    "name": "DLF Ltd.",
-    "sector": "Realty",
-    "close": 810.25,
-    "ret6m": 38.0
-   },
-   {
-    "symbol": "HCLTECH",
-    "name": "HCL Technologies Ltd.",
-    "sector": "Information Technology",
-    "close": 1528.8,
-    "ret6m": 37.8
-   },
-   {
-    "symbol": "PNB",
-    "name": "Punjab National Bank",
-    "sector": "Financial Services",
-    "close": 145.15,
-    "ret6m": 35.8
-   },
-   {
-    "symbol": "TVSMOTOR",
-    "name": "TVS Motor Company Ltd.",
-    "sector": "Automobile and Auto Components",
-    "close": 4475.2,
-    "ret6m": 35.1
+    "close": 58100.0,
+    "ret6m": 48.7
    },
    {
     "symbol": "TECHM",
     "name": "Tech Mahindra Ltd.",
     "sector": "Information Technology",
-    "close": 958.35,
-    "ret6m": 34.1
+    "close": 945.0,
+    "ret6m": 32.6
+   },
+   {
+    "symbol": "PNB",
+    "name": "Punjab National Bank",
+    "sector": "Financial Services",
+    "close": 143.1,
+    "ret6m": 32.5
+   },
+   {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd.",
+    "sector": "Information Technology",
+    "close": 1462.0,
+    "ret6m": 30.6
+   },
+   {
+    "symbol": "DLF",
+    "name": "DLF Ltd.",
+    "sector": "Realty",
+    "close": 797.0,
+    "ret6m": 29.7
    },
    {
     "symbol": "HAL",
     "name": "Hindustan Aeronautics Ltd.",
     "sector": "Capital Goods",
-    "close": 5509.5,
-    "ret6m": 31.4
+    "close": 5485.0,
+    "ret6m": 28.0
    },
    {
     "symbol": "KOTAKBANK",
     "name": "Kotak Mahindra Bank Ltd.",
     "sector": "Financial Services",
-    "close": 516.2,
-    "ret6m": 28.0
+    "close": 517.0,
+    "ret6m": 27.4
+   },
+   {
+    "symbol": "TVSMOTOR",
+    "name": "TVS Motor Company Ltd.",
+    "sector": "Automobile and Auto Components",
+    "close": 4340.0,
+    "ret6m": 25.5
    },
    {
     "symbol": "ICICIBANK",
     "name": "ICICI Bank Ltd.",
     "sector": "Financial Services",
-    "close": 1667.5,
-    "ret6m": 24.4
+    "close": 1633.3,
+    "ret6m": 23.0
    },
    {
     "symbol": "INDIGO",
     "name": "InterGlobe Aviation Ltd.",
     "sector": "Services",
-    "close": 5793.0,
-    "ret6m": 23.0
+    "close": 5800.0,
+    "ret6m": 18.8
    },
    {
     "symbol": "TCS",
     "name": "Tata Consultancy Services Ltd.",
     "sector": "Information Technology",
-    "close": 2630.0,
-    "ret6m": 21.7
-   },
-   {
-    "symbol": "UNIONBANK",
-    "name": "Union Bank of India",
-    "sector": "Financial Services",
-    "close": 205.6,
-    "ret6m": 20.9
-   },
-   {
-    "symbol": "BAJFINANCE",
-    "name": "Bajaj Finance Ltd.",
-    "sector": "Financial Services",
-    "close": 1094.7,
-    "ret6m": 19.2
-   },
-   {
-    "symbol": "MOTHERSON",
-    "name": "Samvardhana Motherson International Ltd.",
-    "sector": "Automobile and Auto Components",
-    "close": 169.0,
-    "ret6m": 17.9
-   },
-   {
-    "symbol": "BAJAJHLDNG",
-    "name": "Bajaj Holdings & Investment Ltd.",
-    "sector": "Financial Services",
-    "close": 11972.0,
-    "ret6m": 17.8
+    "close": 2562.1,
+    "ret6m": 18.5
    },
    {
     "symbol": "SOLARINDS",
     "name": "Solar Industries India Ltd.",
     "sector": "Chemicals",
-    "close": 20100.0,
-    "ret6m": 17.2
+    "close": 19985.0,
+    "ret6m": 15.7
    },
    {
-    "symbol": "LTM",
-    "name": "LTM Ltd.",
-    "sector": "Information Technology",
-    "close": 4477.4,
-    "ret6m": 16.5
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd.",
+    "sector": "Healthcare",
+    "close": 2084.3,
+    "ret6m": 15.4
    },
    {
-    "symbol": "TRENT",
-    "name": "Trent Ltd.",
-    "sector": "Consumer Services",
-    "close": 3204.2,
-    "ret6m": 16.3
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences Ltd.",
+    "sector": "Healthcare",
+    "close": 1253.2,
+    "ret6m": 15.2
+   },
+   {
+    "symbol": "TORNTPHARM",
+    "name": "Torrent Pharmaceuticals Ltd.",
+    "sector": "Healthcare",
+    "close": 5184.5,
+    "ret6m": 15.1
+   },
+   {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Ltd.",
+    "sector": "Financial Services",
+    "close": 1079.2,
+    "ret6m": 14.5
+   },
+   {
+    "symbol": "UNIONBANK",
+    "name": "Union Bank of India",
+    "sector": "Financial Services",
+    "close": 195.65,
+    "ret6m": 14.2
+   },
+   {
+    "symbol": "BAJAJHLDNG",
+    "name": "Bajaj Holdings & Investment Ltd.",
+    "sector": "Financial Services",
+    "close": 11736.0,
+    "ret6m": 14.1
    }
   ]
  },
@@ -1064,7 +1068,7 @@
   ]
  ],
  "validation": {
-  "sessionsTracked": 21,
+  "sessionsTracked": 22,
   "backtestEdge": false
  },
  "gaps": [],

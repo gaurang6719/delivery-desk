@@ -1,126 +1,184 @@
 {
- "asOf": "2026-12-30",
- "generatedAt": "2027-01-01T02:07+05:30",
+ "asOf": "2026-12-31",
+ "generatedAt": "2027-01-02T02:27+05:30",
  "verdict": "PAPER SETUP",
  "verdictTone": "good",
- "summary": "TATACAP is in its entry zone. Log it as a paper trade only, because the tested rules lost money after charges.",
+ "summary": "GRASIM is in its entry zone. Log it as a paper trade only, because the tested rules lost money after charges.",
  "classification": "Moderately bullish",
  "market": [
   {
    "name": "NIFTY 50",
-   "close": 25078.65,
-   "d1": -0.78,
-   "d5": -1.52,
-   "rsi": 41.9,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY 500",
-   "close": 23443.05,
-   "d1": -0.9,
-   "d5": -1.46,
-   "rsi": 39.6,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "BANK NIFTY",
-   "close": 62653.45,
-   "d1": -0.31,
-   "d5": -0.14,
-   "rsi": 49.1,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "India VIX",
-   "close": 13.39,
-   "d1": 2.21,
-   "d5": 0.07,
-   "rsi": 40.3,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY IT",
-   "close": 31749.55,
-   "d1": -0.01,
-   "d5": -3.12,
-   "rsi": 41.8,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY Auto",
-   "close": 27725.3,
-   "d1": -0.83,
-   "d5": -1.37,
-   "rsi": 44.1,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY Pharma",
-   "close": 31622.25,
-   "d1": -0.25,
-   "d5": 0.51,
-   "rsi": 70.8,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY Metal",
-   "close": 11060.25,
-   "d1": -2.24,
-   "d5": -3.13,
-   "rsi": 24.7,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY FMCG",
-   "close": 46683.0,
-   "d1": -1.81,
-   "d5": -3.33,
-   "rsi": 35.8,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "NIFTY Energy",
-   "close": 35647.0,
-   "d1": -1.15,
-   "d5": -1.34,
-   "rsi": 34.3,
-   "date": "2026-12-30"
-  },
-  {
-   "name": "S&P 500",
-   "close": 7260.01,
-   "d1": -0.97,
-   "d5": -1.61,
-   "rsi": 47.8,
-   "date": "2026-12-31"
-  },
-  {
-   "name": "Brent crude",
-   "close": 90.16,
-   "d1": 3.6,
-   "d5": -0.54,
+   "close": 25309.9,
+   "d1": 0.92,
+   "d5": -0.85,
    "rsi": 48.0,
    "date": "2026-12-31"
   },
   {
-   "name": "USD/INR",
-   "close": 93.58,
-   "d1": 0.01,
-   "d5": 0.9,
-   "rsi": 60.2,
+   "name": "NIFTY 500",
+   "close": 23642.85,
+   "d1": 0.85,
+   "d5": -0.99,
+   "rsi": 45.8,
    "date": "2026-12-31"
+  },
+  {
+   "name": "BANK NIFTY",
+   "close": 62959.55,
+   "d1": 0.49,
+   "d5": -0.05,
+   "rsi": 51.5,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "India VIX",
+   "close": 13.37,
+   "d1": -0.15,
+   "d5": 2.3,
+   "rsi": 40.1,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "NIFTY IT",
+   "close": 32097.05,
+   "d1": 1.09,
+   "d5": -0.79,
+   "rsi": 45.6,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "NIFTY Auto",
+   "close": 28129.65,
+   "d1": 1.46,
+   "d5": -0.89,
+   "rsi": 50.9,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "NIFTY Pharma",
+   "close": 31290.4,
+   "d1": -1.05,
+   "d5": -1.14,
+   "rsi": 63.5,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "NIFTY Metal",
+   "close": 11298.2,
+   "d1": 2.15,
+   "d5": -1.18,
+   "rsi": 37.0,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "NIFTY FMCG",
+   "close": 47206.85,
+   "d1": 1.12,
+   "d5": -2.85,
+   "rsi": 41.7,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "NIFTY Energy",
+   "close": 36065.6,
+   "d1": 1.17,
+   "d5": -0.4,
+   "rsi": 43.2,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "S&P 500",
+   "close": 7265.61,
+   "d1": -0.9,
+   "d5": -1.53,
+   "rsi": 48.0,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "Brent crude",
+   "close": 90.33,
+   "d1": 3.79,
+   "d5": -0.35,
+   "rsi": 48.3,
+   "date": "2026-12-31"
+  },
+  {
+   "name": "USD/INR",
+   "close": 93.56,
+   "d1": -0.13,
+   "d5": 0.76,
+   "rsi": 59.0,
+   "date": "2027-01-01"
   }
  ],
  "notes": [
-  "22 of 99 NIFTY 100 stocks scanned are above EMA 20, and 2 have an RSI above 70.",
-  "NIFTY is -1.6% from its EMA 20."
+  "29 of 99 NIFTY 100 stocks scanned are above EMA 20, and 0 have an RSI above 70.",
+  "NIFTY is -0.6% from its EMA 20."
  ],
  "candidates": [
+  {
+   "symbol": "POWERGRID",
+   "name": "Power Grid Corporation of India Ltd.",
+   "sector": "Power",
+   "score": 68,
+   "scoreOf": 75,
+   "parts": {
+    "Trend": [
+     20,
+     20
+    ],
+    "Volume and delivery": [
+     8,
+     10
+    ],
+    "Sector and strength": [
+     5,
+     10
+    ],
+    "Support and resistance": [
+     10,
+     10
+    ],
+    "Net risk/reward": [
+     15,
+     15
+    ],
+    "Market": [
+     10,
+     10
+    ]
+   },
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 272.9,
+   "vwap": 270.46,
+   "rsi": 58.4,
+   "volRatio": 1.0,
+   "delivery": 58.92,
+   "rs20": 4.0,
+   "ema20": 267.7,
+   "ema50": 265.4,
+   "ema200": 272.9,
+   "entryLow": 266.35,
+   "entryHigh": 270.35,
+   "entry": 268.35,
+   "stop": 262.25,
+   "t1": 283.0,
+   "t2": 289.1,
+   "inZone": false,
+   "supportLevels": [
+    263.5,
+    263.0
+   ],
+   "resistanceLevels": [
+    283.0,
+    325.0
+   ]
+  },
   {
    "symbol": "ZYDUSLIFE",
    "name": "Zydus Lifesciences Ltd.",
    "sector": "Healthcare",
-   "score": 64,
+   "score": 60,
    "scoreOf": 75,
    "parts": {
     "Trend": [
@@ -128,7 +186,7 @@
      20
     ],
     "Volume and delivery": [
-     10,
+     6,
      10
     ],
     "Sector and strength": [
@@ -149,21 +207,21 @@
     ]
    },
    "recommendation": "WAIT FOR ENTRY",
-   "close": 1306.5,
-   "vwap": 1303.11,
-   "rsi": 62.0,
-   "volRatio": 1.04,
-   "delivery": 59.55,
-   "rs20": 12.4,
-   "ema20": 1278.8,
-   "ema50": 1233.1,
-   "ema200": 1124.7,
-   "entryLow": 1272.4,
-   "entryHigh": 1291.6,
-   "entry": 1282.0,
-   "stop": 1230.3,
+   "close": 1296.0,
+   "vwap": 1288.31,
+   "rsi": 58.4,
+   "volRatio": 0.98,
+   "delivery": 43.69,
+   "rs20": 9.5,
+   "ema20": 1280.4,
+   "ema50": 1235.6,
+   "ema200": 1126.4,
+   "entryLow": 1274.05,
+   "entryHigh": 1293.25,
+   "entry": 1283.65,
+   "stop": 1229.95,
    "t1": 1357.1,
-   "t2": 1385.35,
+   "t2": 1390.95,
    "inZone": false,
    "supportLevels": [
     1238.1,
@@ -175,126 +233,10 @@
    ]
   },
   {
-   "symbol": "POWERGRID",
-   "name": "Power Grid Corporation of India Ltd.",
-   "sector": "Power",
-   "score": 63,
-   "scoreOf": 75,
-   "parts": {
-    "Trend": [
-     20,
-     20
-    ],
-    "Volume and delivery": [
-     10,
-     10
-    ],
-    "Sector and strength": [
-     5,
-     10
-    ],
-    "Support and resistance": [
-     10,
-     10
-    ],
-    "Net risk/reward": [
-     8,
-     15
-    ],
-    "Market": [
-     10,
-     10
-    ]
-   },
-   "recommendation": "WAIT FOR ENTRY",
-   "close": 273.7,
-   "vwap": 270.54,
-   "rsi": 59.6,
-   "volRatio": 1.54,
-   "delivery": 66.05,
-   "rs20": 3.9,
-   "ema20": 267.1,
-   "ema50": 265.1,
-   "ema200": 272.9,
-   "entryLow": 265.8,
-   "entryHigh": 269.8,
-   "entry": 267.8,
-   "stop": 261.7,
-   "t1": 274.05,
-   "t2": 280.0,
-   "inZone": false,
-   "supportLevels": [
-    263.0,
-    262.8
-   ],
-   "resistanceLevels": [
-    274.0,
-    283.0
-   ]
-  },
-  {
-   "symbol": "GRASIM",
-   "name": "Grasim Industries Ltd.",
-   "sector": "Construction Materials",
-   "score": 63,
-   "scoreOf": 75,
-   "parts": {
-    "Trend": [
-     20,
-     20
-    ],
-    "Volume and delivery": [
-     10,
-     10
-    ],
-    "Sector and strength": [
-     5,
-     10
-    ],
-    "Support and resistance": [
-     10,
-     10
-    ],
-    "Net risk/reward": [
-     8,
-     15
-    ],
-    "Market": [
-     10,
-     10
-    ]
-   },
-   "recommendation": "WAIT FOR ENTRY",
-   "close": 3176.0,
-   "vwap": 3136.75,
-   "rsi": 56.8,
-   "volRatio": 2.58,
-   "delivery": 74.96,
-   "rs20": 3.9,
-   "ema20": 3119.7,
-   "ema50": 3105.6,
-   "ema200": 3041.3,
-   "entryLow": 3104.1,
-   "entryHigh": 3150.9,
-   "entry": 3127.5,
-   "stop": 3023.4,
-   "t1": 3239.0,
-   "t2": 3335.65,
-   "inZone": false,
-   "supportLevels": [
-    3040.5,
-    3009.0
-   ],
-   "resistanceLevels": [
-    3239.0,
-    3239.0
-   ]
-  },
-  {
-   "symbol": "TATACAP",
-   "name": "Tata Capital Ltd.",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance Ltd.",
    "sector": "Financial Services",
-   "score": 63,
+   "score": 59,
    "scoreOf": 75,
    "parts": {
     "Trend": [
@@ -302,7 +244,7 @@
      20
     ],
     "Volume and delivery": [
-     10,
+     6,
      10
     ],
     "Sector and strength": [
@@ -322,36 +264,36 @@
      10
     ]
    },
-   "recommendation": "PAPER SETUP",
-   "close": 342.0,
-   "vwap": 341.08,
-   "rsi": 53.6,
-   "volRatio": 1.05,
-   "delivery": 71.78,
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 1104.1,
+   "vwap": 1091.07,
+   "rsi": 55.6,
+   "volRatio": 0.81,
+   "delivery": 43.27,
    "rs20": 3.2,
-   "ema20": 339.6,
-   "ema50": 339.3,
-   "ema200": 338.7,
-   "entryLow": 337.85,
-   "entryHigh": 342.95,
-   "entry": 340.4,
-   "stop": 328.4,
-   "t1": 354.85,
-   "t2": 364.35,
-   "inZone": true,
+   "ema20": 1087.4,
+   "ema50": 1067.2,
+   "ema200": 1016.7,
+   "entryLow": 1081.95,
+   "entryHigh": 1098.25,
+   "entry": 1090.1,
+   "stop": 1057.1,
+   "t1": 1126.9,
+   "t2": 1156.1,
+   "inZone": false,
    "supportLevels": [
-    330.1,
-    329.5
+    1078.2,
+    1064.0
    ],
    "resistanceLevels": [
-    354.9,
-    362.0
+    1126.9,
+    1148.0
    ]
   },
   {
-   "symbol": "IOC",
-   "name": "Indian Oil Corporation Ltd.",
-   "sector": "Oil Gas & Consumable Fuels",
+   "symbol": "ETERNAL",
+   "name": "Eternal Ltd.",
+   "sector": "Consumer Services",
    "score": 58,
    "scoreOf": 75,
    "parts": {
@@ -360,7 +302,65 @@
      20
     ],
     "Volume and delivery": [
+     5,
+     10
+    ],
+    "Sector and strength": [
      10,
+     10
+    ],
+    "Support and resistance": [
+     10,
+     10
+    ],
+    "Net risk/reward": [
+     8,
+     15
+    ],
+    "Market": [
+     10,
+     10
+    ]
+   },
+   "recommendation": "WAIT FOR ENTRY",
+   "close": 417.0,
+   "vwap": 412.06,
+   "rsi": 67.9,
+   "volRatio": 0.57,
+   "delivery": 54.16,
+   "rs20": 13.0,
+   "ema20": 401.0,
+   "ema50": 378.2,
+   "ema200": 324.1,
+   "entryLow": 399.05,
+   "entryHigh": 405.05,
+   "entry": 402.05,
+   "stop": 392.35,
+   "t1": 414.0,
+   "t2": 421.45,
+   "inZone": false,
+   "supportLevels": [
+    394.5,
+    356.5
+   ],
+   "resistanceLevels": [
+    414.0,
+    417.0
+   ]
+  },
+  {
+   "symbol": "GRASIM",
+   "name": "Grasim Industries Ltd.",
+   "sector": "Construction Materials",
+   "score": 56,
+   "scoreOf": 75,
+   "parts": {
+    "Trend": [
+     15,
+     20
+    ],
+    "Volume and delivery": [
+     8,
      10
     ],
     "Sector and strength": [
@@ -381,29 +381,29 @@
     ]
    },
    "recommendation": "PAPER SETUP",
-   "close": 146.57,
-   "vwap": 146.09,
-   "rsi": 55.5,
-   "volRatio": 1.13,
-   "delivery": 52.85,
-   "rs20": 5.2,
-   "ema20": 145.3,
-   "ema50": 142.8,
-   "ema200": 142.4,
-   "entryLow": 144.6,
-   "entryHigh": 146.8,
-   "entry": 145.7,
-   "stop": 141.6,
-   "t1": 150.05,
-   "t2": 153.9,
+   "close": 3120.2,
+   "vwap": 3127.17,
+   "rsi": 50.5,
+   "volRatio": 0.89,
+   "delivery": 53.66,
+   "rs20": 1.7,
+   "ema20": 3119.7,
+   "ema50": 3106.2,
+   "ema200": 3042.1,
+   "entryLow": 3104.15,
+   "entryHigh": 3150.95,
+   "entry": 3120.2,
+   "stop": 3023.95,
+   "t1": 3217.3,
+   "t2": 3312.65,
    "inZone": true,
    "supportLevels": [
-    142.3,
-    141.1
+    3040.5,
+    3009.0
    ],
    "resistanceLevels": [
-    150.1,
-    151.8
+    3217.3,
+    3230.0
    ]
   }
  ],
@@ -414,141 +414,141 @@
     "symbol": "DIVISLAB",
     "name": "Divi's Laboratories Ltd.",
     "sector": "Healthcare",
-    "close": 13290.0,
-    "ret6m": 102.7
+    "close": 13080.0,
+    "ret6m": 98.8
    },
    {
     "symbol": "ETERNAL",
     "name": "Eternal Ltd.",
     "sector": "Consumer Services",
-    "close": 413.5,
-    "ret6m": 59.4
+    "close": 417.0,
+    "ret6m": 57.6
    },
    {
     "symbol": "BOSCHLTD",
     "name": "Bosch Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 2805.0,
-    "ret6m": 40.7
+    "close": 2855.0,
+    "ret6m": 43.1
    },
    {
     "symbol": "PNB",
     "name": "Punjab National Bank",
     "sector": "Financial Services",
-    "close": 144.3,
-    "ret6m": 34.9
-   },
-   {
-    "symbol": "KOTAKBANK",
-    "name": "Kotak Mahindra Bank Ltd.",
-    "sector": "Financial Services",
-    "close": 506.3,
-    "ret6m": 28.0
+    "close": 143.55,
+    "ret6m": 34.5
    },
    {
     "symbol": "HCLTECH",
     "name": "HCL Technologies Ltd.",
     "sector": "Information Technology",
-    "close": 1397.0,
-    "ret6m": 26.7
+    "close": 1434.5,
+    "ret6m": 33.8
+   },
+   {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd.",
+    "sector": "Financial Services",
+    "close": 521.7,
+    "ret6m": 33.0
    },
    {
     "symbol": "TECHM",
     "name": "Tech Mahindra Ltd.",
     "sector": "Information Technology",
-    "close": 906.35,
-    "ret6m": 26.4
+    "close": 918.0,
+    "ret6m": 30.7
    },
    {
     "symbol": "DLF",
     "name": "DLF Ltd.",
     "sector": "Realty",
-    "close": 773.3,
-    "ret6m": 25.8
+    "close": 788.15,
+    "ret6m": 27.1
    },
    {
     "symbol": "TVSMOTOR",
     "name": "TVS Motor Company Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 4349.0,
-    "ret6m": 25.8
+    "close": 4328.1,
+    "ret6m": 25.1
    },
    {
     "symbol": "HAL",
     "name": "Hindustan Aeronautics Ltd.",
     "sector": "Capital Goods",
-    "close": 5247.5,
-    "ret6m": 20.8
+    "close": 5433.0,
+    "ret6m": 24.0
    },
    {
-    "symbol": "SUNPHARMA",
-    "name": "Sun Pharmaceutical Industries Ltd.",
-    "sector": "Healthcare",
-    "close": 2206.2,
-    "ret6m": 17.7
-   },
-   {
-    "symbol": "ZYDUSLIFE",
-    "name": "Zydus Lifesciences Ltd.",
-    "sector": "Healthcare",
-    "close": 1306.5,
-    "ret6m": 16.5
-   },
-   {
-    "symbol": "ICICIBANK",
-    "name": "ICICI Bank Ltd.",
-    "sector": "Financial Services",
-    "close": 1612.0,
-    "ret6m": 16.2
-   },
-   {
-    "symbol": "SOLARINDS",
-    "name": "Solar Industries India Ltd.",
-    "sector": "Chemicals",
-    "close": 20400.0,
-    "ret6m": 14.6
-   },
-   {
-    "symbol": "UNIONBANK",
-    "name": "Union Bank of India",
-    "sector": "Financial Services",
-    "close": 198.46,
-    "ret6m": 13.7
-   },
-   {
-    "symbol": "BAJFINANCE",
-    "name": "Bajaj Finance Ltd.",
-    "sector": "Financial Services",
-    "close": 1115.4,
-    "ret6m": 13.6
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services Ltd.",
+    "sector": "Information Technology",
+    "close": 2518.9,
+    "ret6m": 24.0
    },
    {
     "symbol": "EICHERMOT",
     "name": "Eicher Motors Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 8362.5,
-    "ret6m": 12.6
+    "close": 8485.5,
+    "ret6m": 20.0
    },
    {
-    "symbol": "TITAN",
-    "name": "Titan Company Ltd.",
-    "sector": "Consumer Durables",
-    "close": 4795.2,
-    "ret6m": 12.1
+    "symbol": "ICICIBANK",
+    "name": "ICICI Bank Ltd.",
+    "sector": "Financial Services",
+    "close": 1623.8,
+    "ret6m": 18.1
    },
    {
-    "symbol": "TORNTPHARM",
-    "name": "Torrent Pharmaceuticals Ltd.",
+    "symbol": "ZYDUSLIFE",
+    "name": "Zydus Lifesciences Ltd.",
     "sector": "Healthcare",
-    "close": 5187.5,
-    "ret6m": 11.4
+    "close": 1296.0,
+    "ret6m": 16.5
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries Ltd.",
+    "sector": "Healthcare",
+    "close": 2136.0,
+    "ret6m": 14.7
+   },
+   {
+    "symbol": "UNIONBANK",
+    "name": "Union Bank of India",
+    "sector": "Financial Services",
+    "close": 197.15,
+    "ret6m": 14.3
    },
    {
     "symbol": "M&M",
     "name": "Mahindra & Mahindra Ltd.",
     "sector": "Automobile and Auto Components",
-    "close": 3402.9,
-    "ret6m": 10.0
+    "close": 3480.3,
+    "ret6m": 13.4
+   },
+   {
+    "symbol": "TORNTPHARM",
+    "name": "Torrent Pharmaceuticals Ltd.",
+    "sector": "Healthcare",
+    "close": 5185.0,
+    "ret6m": 12.2
+   },
+   {
+    "symbol": "BAJAJ-AUTO",
+    "name": "Bajaj Auto Ltd.",
+    "sector": "Automobile and Auto Components",
+    "close": 10840.0,
+    "ret6m": 11.6
+   },
+   {
+    "symbol": "BAJAJHLDNG",
+    "name": "Bajaj Holdings & Investment Ltd.",
+    "sector": "Financial Services",
+    "close": 11823.0,
+    "ret6m": 11.5
    }
   ]
  },
@@ -1068,7 +1068,7 @@
   ]
  ],
  "validation": {
-  "sessionsTracked": 29,
+  "sessionsTracked": 30,
   "backtestEdge": false
  },
  "gaps": [],
